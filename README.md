@@ -1,12 +1,11 @@
 <div align="center">
 
-<img src="assets/horizonte.jpg" width="100%" alt="Horizonte de eventos" />
+<img src="assets/horizonte.gif" width="100%" alt="Horizonte de eventos" />
 
 <br/><br/>
 
 <img src="assets/titulo.svg" width="100%" alt="Maurício Carvalho, Full Stack Developer" />
 
-<a href="https://github.com/Maure7"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=17&pause=1400&color=FFFFFF&center=true&vCenter=true&width=640&lines=Interfaces+que+parecem+simples+d%C3%A3o+trabalho.;CSS+bem+feito+%C3%A9+detalhe%2C+ritmo+e+consist%C3%AAncia.;Do+banco+de+dados+ao+pixel." alt="Frases animadas" /></a>
 
 <p>
   <a href="https://www.linkedin.com/in/mauricio-carvalho-654b35308/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -52,7 +51,7 @@ Sou sócio da **&lt;/front&gt;**, onde desenvolvemos sites, softwares e chatbots
 
 <img src="assets/divisor.svg" width="100%" />
 
-<h2 align="center">Projetos</h2>
+<h2 align="center">PROJETOS RELEVANTES</h2>
 
 <table>
 <tr><td width="50%" valign="top">
@@ -78,45 +77,6 @@ Assistente pessoal por voz com painel web e app Android.
 - **Gemini e Ollama:** IA na nuvem e local
 
 </td></tr>
-<tr><td width="50%" valign="top">
-
-### [Semáforo](https://github.com/Maure7/Semaforo) · ASTRO
-Gestão de concessionária, base do ASTRO da &lt;/front&gt;.
-
-- **Java 21 + JavaFX (FXML):** telas de desktop
-- **DAO:** acesso a dados separado dos modelos
-- **PostgreSQL (Neon) / SQLite:** banco na nuvem ou local
-- **Apache POI:** contratos e relatórios em Word
-- **WiX:** instalador MSI (ASTRO)
-
-</td><td width="50%" valign="top">
-
-### [sdTarefa](https://github.com/Maure7/sdTarefa)
-API REST de sistemas distribuídos.
-
-- **Spring Boot 3:** camada web e injeção de dependências
-- **Spring Data JPA + H2:** persistência
-- **JUnit:** testes automatizados
-- **Docker:** imagem leve para rodar em qualquer lugar
-
-</td></tr>
-<tr><td width="50%" valign="top">
-
-### [IFNews](https://github.com/Maure7/provaFinalHtml)
-Portal de notícias responsivo.
-
-- **HTML semântico + CSS:** grade de notícias e menu com submenu
-- **JavaScript puro:** contagem regressiva, carrossel e validação de formulário
-
-</td><td width="50%" valign="top">
-
-### [Site FURIA](https://github.com/Maure7/siteFuria)
-Página de estudo de estilo e layout.
-
-- **Sass:** variáveis, aninhamento e organização do CSS
-- **Layout responsivo:** sem frameworks
-
-</td></tr>
 </table>
 
 <img src="assets/divisor.svg" width="100%" />
@@ -139,6 +99,6 @@ Página de estudo de estilo e layout.
 
 I'm a **full stack developer** and an Information Systems (ADS) student at **IFSul**, Brazil (graduating Dec 2026). I work end to end, from the database to the interface, but I'm most at home building **web and desktop interfaces**: careful **CSS** (layout, typography, theming, motion) and **UX/UI** with accessibility in mind. Co-founder of **&lt;/front&gt;** (websites, software and chatbots for businesses). Open to developer roles, remote or in southern Brazil.
 
-**Projects:** FOUX (React, Electron, CSS theming), JARVIS (TypeScript, Node.js, Kotlin, Python), Semáforo/ASTRO (Java, JavaFX, PostgreSQL), sdTarefa (Spring Boot, JPA, Docker), IFNews (HTML, CSS, JavaScript), FURIA page (Sass).
+**Relevant projects:** FOUX (React, Electron, CSS theming) and JARVIS (TypeScript, Node.js, Kotlin, Python).
 
 </details>
