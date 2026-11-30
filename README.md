@@ -22,13 +22,13 @@
 <table border="0"><tr>
 <td width="62%" valign="top">
 
-Sou **desenvolvedor full stack** e estudante de **Análise e Desenvolvimento de Sistemas no IFSul** (conclusão em dezembro de 2026), em Sant'Ana do Livramento, RS.
+Sou **desenvolvedor full stack** e estudante de Análise e Desenvolvimento de Sistemas no IFSul (conclusão em julho de 2027), em Sant'Ana do Livramento, RS.
 
-Trabalho de ponta a ponta, do banco de dados à interface, mas é na **interface** que eu mais gosto de estar: **aplicações web e desktop**, **CSS** escrito com cuidado (layout, tipografia, temas, animações) e **UX/UI** pensada para quem vai usar, com acessibilidade, contraste e respostas visuais claras.
+Trabalho com sistemas web e desktop. Gosto de começar pelo front-end, onde UX/UI e um CSS bem cuidado fazem diferença para quem usa, e de ir até o back-end sob medida, sempre com um olho na cibersegurança. Prefiro projetos que eu consiga construir da tela ao servidor e entender por inteiro.
 
-Sou sócio da **&lt;/front&gt;**, onde desenvolvemos sites, softwares e chatbots para empresas.
+Sou sócio da **&lt;/front&gt;**, onde fazemos sites, softwares e chatbots para empresas.
 
-**Procurando:** vaga de desenvolvedor, remota ou no RS.
+**Procurando:** vaga de desenvolvedor remota.
 
 </td>
 <td width="38%" align="center" valign="middle">
