@@ -15,7 +15,7 @@
 
 </div>
 
-<img src="assets/divisor.svg" width="100%" />
+<br/>
 
 <h2 align="center">Sobre mim</h2>
 
@@ -36,7 +36,7 @@ Sou sócio da **&lt;/front&gt;**, onde desenvolvemos sites, softwares e chatbots
 </td>
 </tr></table>
 
-<img src="assets/divisor.svg" width="100%" />
+<br/>
 
 <h2 align="center">Tecnologias</h2>
 
@@ -49,7 +49,7 @@ Sou sócio da **&lt;/front&gt;**, onde desenvolvemos sites, softwares e chatbots
 <img src="https://img.shields.io/badge/Node.js-000?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Java-000?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring_Boot-000?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-000?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/SQLite-000?style=flat-square&logo=sqlite&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-000?style=flat-square&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Git-000?style=flat-square&logo=git&logoColor=white" />
 </p>
 
-<img src="assets/divisor.svg" width="100%" />
+<br/>
 
 <h2 align="center">PROJETOS RELEVANTES</h2>
 
@@ -79,7 +79,7 @@ Assistente pessoal por voz com painel web e app Android.
 </td></tr>
 </table>
 
-<img src="assets/divisor.svg" width="100%" />
+<br/>
 
 <h2 align="center">Estatísticas</h2>
 
